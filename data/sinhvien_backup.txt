@@ -1,0 +1,5 @@
+SV01 | Nguyễn Văn An | CNTT_K20A
+SV02 | Trần Thị Bình | CNTT_K20A
+SV03 | Lê Hoàng Cường | CNTT_K20B
+SV04 | Phạm Minh Đức | CNTT_K20A
+SV05 | Võ Thị Em | CNTT_K20B
