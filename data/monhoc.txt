@@ -1,0 +1,4 @@
+MH01 | Linux và lập trình mã nguồn mở | 3 tín chỉ
+MH02 | Hệ điều hành | 3 tín chỉ
+MH03 | Mạng máy tính | 3 tín chỉ
+MH04 | Cơ sở dữ liệu | 4 tín chỉ
